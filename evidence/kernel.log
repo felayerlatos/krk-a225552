@@ -1,0 +1,121 @@
+
+----- Rules / exit=0 / 12.474s / 1932 MiB -----
+Rules.lean:247:5: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Rules.lean:247:24: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+----- Symmetry / exit=0 / 6.807s / 1193 MiB -----
+
+----- Flee / exit=0 / 14.51s / 2271 MiB -----
+Flee.lean:690:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Flee.lean:694:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+----- Outer / exit=0 / 25.852s / 3582 MiB -----
+
+----- HelmSound / exit=0 / 39.463s / 5825 MiB -----
+
+----- Bead / exit=0 / 5.369s / 1060 MiB -----
+'H2Proof.Lantern.cell_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Lattice / exit=0 / 5.409s / 1051 MiB -----
+'H2Proof.Lantern.flag_ltPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Light / exit=0 / 5.17s / 997 MiB -----
+'H2Proof.Lantern.lit_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- PrismMap / exit=0 / 5.208s / 1002 MiB -----
+'H2Proof.Lantern.cell_orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Drift / exit=0 / 5.43s / 1072 MiB -----
+'H2Proof.Lantern.cell_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Meter / exit=0 / 4.953s / 998 MiB -----
+'H2Proof.Lantern.buy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Reply / exit=0 / 5.097s / 1013 MiB -----
+'H2Proof.Lantern.from_post' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H2Proof.Lantern.cost_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Choose / exit=0 / 5.25s / 1052 MiB -----
+'H2Proof.Lantern.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Center / exit=0 / 5.67s / 1102 MiB -----
+'H2Proof.Lantern.cell_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Landing / exit=0 / 4.993s / 1008 MiB -----
+'H2Proof.Lantern.entry_of_landing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Audit / exit=0 / 5.059s / 990 MiB -----
+H2Proof.Lantern.certificate {p : ℕ} {B : Book} (test : Passed p B) : ∃ C, ValidHelmCert p C
+'H2Proof.Lantern.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Route / exit=0 / 4.943s / 1002 MiB -----
+'H2Proof.Lantern.exists_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Pages0 / exit=0 / 158.665s / 2159 MiB -----
+
+----- Cover0 / exit=0 / 195.231s / 13629 MiB -----
+H2Proof.Lantern.witness0 : ∃ C, ValidHelmCert 0 C
+'H2Proof.Lantern.witness0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Pages1 / exit=0 / 157.255s / 2160 MiB -----
+
+----- Cover1 / exit=0 / 179.866s / 2093 MiB -----
+H2Proof.Lantern.witness1 : ∃ C, ValidHelmCert 1 C
+'H2Proof.Lantern.witness1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Upper / exit=0 / 5.014s / 978 MiB -----
+H2Proof.allStarts (n : ℕ) (hn : 25 ≤ n) (w q b : H2Proof.Pt) (st : Start n w q b) : Win n (H2Proof.T n) w q b
+'H2Proof.allStarts' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.R_oeis_a225552_R1.upper : OMA.R_oeis_a225552_R1.H2
+'OMA.R_oeis_a225552_R1.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Long / exit=0 / 304.256s / 5491 MiB -----
+KQKLab.Prism.closure : KQKLab.Prism.Closed KQKLab.Prism.packed
+'KQKLab.Prism.closure' depends on axioms: [propext, Quot.sound]
+KQKLab.Prism.entryChecks : KQKLab.Prism.Exams KQKLab.Prism.packed
+'KQKLab.Prism.entryChecks' depends on axioms: [propext, Quot.sound]
+KQKLab.Prism.intermediate {n k j : ℕ} {w r b : Pt} (st : Start n w r b) (win : Win n k w r b) (late : ¬Win n j w r b) :
+  ∃ u q v, Start n u q v ∧ Win n (j + 1) u q v ∧ ¬Win n j u q v
+'KQKLab.Prism.intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+KQKLab.Prism.slow {n : ℕ} (big : 25 ≤ n) :
+  Start n origin (seed (KQKLab.Prism.half n)) (center (KQKLab.Prism.half n)) ∧
+    Win n ((n - 2) * KQKLab.Wall.budget n + 1) origin (seed (KQKLab.Prism.half n)) (center (KQKLab.Prism.half n)) ∧
+      ¬Win n (KQKLab.Prism.target n - 1) origin (seed (KQKLab.Prism.half n)) (center (KQKLab.Prism.half n))
+'KQKLab.Prism.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.solution : OMA.R_oeis_a225552_R1.H1
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Exact / exit=0 / 18.146s / 3450 MiB -----
+OMA.S_oeis_a225552.hard_start (n : ℕ) (hn : 24 < n) :
+  have s := ↑((n - 1) / 2);
+  have L := 2 * n - 3 + (n + 1) / 2 - n / 6;
+  Start n (0, 0) (s - 1, s - 1) (s, s) ∧
+    Win n L (0, 0) (s - 1, s - 1) (s, s) ∧ ¬Win n (L - 1) (0, 0) (s - 1, s - 1) (s, s)
+'OMA.S_oeis_a225552.hard_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.S_oeis_a225552.exact_nat (n : ℕ) (hn : 24 < n) : a n = 2 * n - 3 + (n + 1) / 2 - n / 6
+'OMA.S_oeis_a225552.exact_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.S_oeis_a225552.main (n : ℕ) : 24 < n → ↑(S_oeis_a225552.a n) = 2 * ↑n - 3 + ↑((n + 1) / 2) - ↑(n / 6)
+'OMA.S_oeis_a225552.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- Tempo / exit=0 / 16.053s / 3499 MiB -----
+H2Proof.Tempo.edge_alone_fails (k : ℕ) (hk : 2 ≤ k) : ¬UniformEdgeSaving (12 * k + 6)
+'H2Proof.Tempo.edge_alone_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+H2Proof.Tempo.one_move_gap (k : ℕ) (hk : 2 ≤ k) :
+  have n := 12 * k + 6;
+  have s := 6 * ↑k + 2;
+  At n s (leftSide s) (22 * k + 9) ∧ At n s (rightSide s) (22 * k + 10)
+'H2Proof.Tempo.one_move_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

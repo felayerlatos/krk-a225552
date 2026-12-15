@@ -1,0 +1,324 @@
+{
+  "project": "A225552 / RookExact",
+  "compiler": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "source_modules": 25,
+  "kernel_jobs_per_parity": 273,
+  "valid_zones_per_parity": 729,
+  "slots_per_zone": 48841,
+  "slot_count_including_padding": 71210178,
+  "lean_seconds_sum": 1196.143,
+  "peak_MiB": 13629,
+  "warnings": [
+    "Rules.lean:247:5: warning: Variable name `hw` is not explicitly referenced.",
+    "Rules.lean:247:24: warning: Variable name `hq` is not explicitly referenced.",
+    "Flee.lean:690:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "Flee.lean:694:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+  ],
+  "source_alignment": {
+    "same_normalized_chess_body_as_local_OMA_and_H1": "4e1015059641c336a0d0058239df0d441379bc5e2ece3a40fd02dc9cb168c8cf",
+    "same_normalized_R1_H1_H2": true,
+    "same_statement_as_local_OMA": "∀ n : ℕ, 24 < n → (a n : ℤ) = 2 * n - 3 + (((n + 1) / 2 : ℕ) : ℤ) - ((n / 6 : ℕ) : ℤ)",
+    "same_handoff_core_bytes": true,
+    "same_H1_body_except_credit_and_scheduling": true,
+    "old_h1_sha256": "ef582a58ad1db1c094706532dd8f04bf81c11a032ccf05d3ddc08badf5a1ade3",
+    "local_problem_file_sha256": "a9542dd93bc3b34fd7bc51faaede3814db6fcda33b35132d399595b5b051c1ff",
+    "local_reduction_file_sha256": "52601144ccfaaff6c745b92bf42047808156818c29e2a62be889885f9b64271b"
+  },
+  "uncompressed_digit_sha256": {
+    "p0": "03304b96052d271fdd742628874feca5c29a0d90a179ffb2b5d2671cc4592ce6",
+    "p1": "b20a988e13e9330ac06314238c20673b8f432c3bbc8ceb10decee36140c4e661"
+  },
+  "external_inputs_before_price_encoding_sha256": {
+    "helm_c160_0_8812.bin": "4dd6406689b225e9536a3aff10c31b457356384cb8d493997c945785fe4718c1",
+    "helm_c160_1_8812.bin": "e46a577598e466a051312b1216c715e6ac998ad79076f666ce0fda170a19c353"
+  },
+  "modules": [
+    {
+      "module": "Rules",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:01:14.510903+00:00",
+      "exit": 0,
+      "seconds": 12.474,
+      "peakMiB": 1932,
+      "sha256": "3c86801c77dffe85c3bca67f3cd98e3f2645879e442d8555fc8d2cb18aa7ddcf",
+      "logsha256": "bd4776c0f1e4687534463d0119dc2b966eff44109ceb2203e695765b050455dc"
+    },
+    {
+      "module": "Symmetry",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:01:26.985797+00:00",
+      "exit": 0,
+      "seconds": 6.807,
+      "peakMiB": 1193,
+      "sha256": "4f85a230794b704fb2ac32e62bc3834929afd7bd87923abab27aedebf943abde",
+      "logsha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Flee",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:01:33.793739+00:00",
+      "exit": 0,
+      "seconds": 14.51,
+      "peakMiB": 2271,
+      "sha256": "dc821d286357f4a5a243edb294fec62bdb5b263f707c47c08410b2e541e30e7b",
+      "logsha256": "c0e6b8dc80d9156b2eb7b8579f0b3c918893c5916d4c1d2c26c35ec787d73de1"
+    },
+    {
+      "module": "Outer",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:01:48.304756+00:00",
+      "exit": 0,
+      "seconds": 25.852,
+      "peakMiB": 3582,
+      "sha256": "3b90eae913099f83e012835e30bd26904de708a15851d7129da9f93ee5c21d0f",
+      "logsha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "HelmSound",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:02:14.157558+00:00",
+      "exit": 0,
+      "seconds": 39.463,
+      "peakMiB": 5825,
+      "sha256": "f45cb09c8f9e6f9ce4c526f5bb0e67705e8521cafe45ae34ba2e30d755b48b48",
+      "logsha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Bead",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:02:53.622490+00:00",
+      "exit": 0,
+      "seconds": 5.369,
+      "peakMiB": 1060,
+      "sha256": "0429188816a4e6ba661276f37b7c49164d0bef58c17d324f54de045680480e37",
+      "logsha256": "9f403d52c5278bed67ca737846b24b0b189a7ab080aa27849a3a458996c432b6"
+    },
+    {
+      "module": "Lattice",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:02:58.993081+00:00",
+      "exit": 0,
+      "seconds": 5.409,
+      "peakMiB": 1051,
+      "sha256": "c771d571373b57c03707bb14d5c28e74ee20deb8dcb8f129cb98db26df23fc3c",
+      "logsha256": "a2e148bce5541a9a9fdd0fc67cfa679a5f535d4e9bbb78fb01da3843750989a3"
+    },
+    {
+      "module": "Light",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:04.403142+00:00",
+      "exit": 0,
+      "seconds": 5.17,
+      "peakMiB": 997,
+      "sha256": "37aec6e938d0873eeac9e682d9a95ddce4200129d4c40d91ad6da5dea008e343",
+      "logsha256": "ab56f6eec7f18ae6b4302a1414c70b3608d1a908158a63f4d47a8b3e0bddadf4"
+    },
+    {
+      "module": "PrismMap",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:09.574207+00:00",
+      "exit": 0,
+      "seconds": 5.208,
+      "peakMiB": 1002,
+      "sha256": "54f71038145756689860ac04f6e49e04d78c6f48b0c9c39c06ebe970e9298218",
+      "logsha256": "4e0c1f5c44d0ffaa87b5c2b246ec00aa3061ff1c4a822a40ced4efa488626008"
+    },
+    {
+      "module": "Drift",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:14.783602+00:00",
+      "exit": 0,
+      "seconds": 5.43,
+      "peakMiB": 1072,
+      "sha256": "4d8ef2359042c1307fe677e4298bfcdfbdb65f0e55e89e6f10aa7deaeba43e44",
+      "logsha256": "679532a30c50670ac7b5de9cd7b3a57f062afa4f72a9f46f5cfa3fc3bc6e5bcb"
+    },
+    {
+      "module": "Meter",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:20.214943+00:00",
+      "exit": 0,
+      "seconds": 4.953,
+      "peakMiB": 998,
+      "sha256": "7b4f6fc6055a7f716207692ea3f1917011fa88b3e840f2c3b9508a6bab31b057",
+      "logsha256": "32359faa8bc1ece4cf820afb36be9a6dcdf8ba67075d910cc092f3da99c549d7"
+    },
+    {
+      "module": "Reply",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:25.168957+00:00",
+      "exit": 0,
+      "seconds": 5.097,
+      "peakMiB": 1013,
+      "sha256": "f56fb785251cc4fd33af8e02cabe7548effdaa497c5e05dd7a40e4327de0c3cb",
+      "logsha256": "d29ec871ce9482aac7a46e270683e24b515328ee8ea8033196e746eb79a7fbce"
+    },
+    {
+      "module": "Choose",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:30.266576+00:00",
+      "exit": 0,
+      "seconds": 5.25,
+      "peakMiB": 1052,
+      "sha256": "0011a8040cf411dbd9e507f3eaca85920e94bee6523658d209f0fb18723f7791",
+      "logsha256": "f4420d9f775129c774dff80370f133e255f2bd46fd7c5a95b0d216d436692f44"
+    },
+    {
+      "module": "Center",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:35.517474+00:00",
+      "exit": 0,
+      "seconds": 5.67,
+      "peakMiB": 1102,
+      "sha256": "2feeec6adfbc391de7012969f622cf2688fc09c7292faa95a3f6486bddf6b190",
+      "logsha256": "240cc8e15e242f19f7c171ba757e293c800070260f0112ab8aec4d0e7f2175f1"
+    },
+    {
+      "module": "Landing",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:41.188501+00:00",
+      "exit": 0,
+      "seconds": 4.993,
+      "peakMiB": 1008,
+      "sha256": "5b063a30d2161b280257c0180ca181e2832f49059e206302f6c90183283ea9c8",
+      "logsha256": "ac80e343e84e8049f1b9062859423e58723fb8bc257077157c29c0d29cf9b984"
+    },
+    {
+      "module": "Audit",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:46.182704+00:00",
+      "exit": 0,
+      "seconds": 5.059,
+      "peakMiB": 990,
+      "sha256": "86958d54d545856c1af2be1c42fe9e89cb903afe863c6376f432777497b51690",
+      "logsha256": "ffd8575e8cb2c3ebb21b1276940bd9a54cce87b1c5de6e7407a8fa18b3be6ceb"
+    },
+    {
+      "module": "Route",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 8,
+      "start": "2026-12-14T21:03:51.243279+00:00",
+      "exit": 0,
+      "seconds": 4.943,
+      "peakMiB": 1002,
+      "sha256": "de2d325bdc82958d4815f1f8464c363bb0bc6a74fc079cbc6f071572fc92547d",
+      "logsha256": "0f1ca9b87b186ed8951df97ccd66609c3d2c579dc00aad87c4d0567780429cf7"
+    },
+    {
+      "module": "Pages0",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 4,
+      "start": "2026-12-14T21:05:22.823579+00:00",
+      "exit": 0,
+      "seconds": 158.665,
+      "peakMiB": 2159,
+      "sha256": "a0099a3e36db3129b9bd403abf915d951d40647bdabd5d33d49c13eba5c097dc",
+      "logsha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Cover0",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 4,
+      "start": "2026-12-14T21:08:01.536822+00:00",
+      "exit": 0,
+      "seconds": 195.231,
+      "peakMiB": 13629,
+      "sha256": "01e2c50398ec9f3f55d05af135e576f95fa29a0943fc949f3a267e15f6a974e2",
+      "logsha256": "5024c80c95a25974156410abe41d6cb7d57ad9a47ea04db04e7d9e359c06665e"
+    },
+    {
+      "module": "Pages1",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 4,
+      "start": "2026-12-14T21:11:18.564260+00:00",
+      "exit": 0,
+      "seconds": 157.255,
+      "peakMiB": 2160,
+      "sha256": "261c1cec3c44d97e8f843cbc5d9f55f447faa6f2bbc4cfd78c59f05628203f2e",
+      "logsha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Cover1",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 4,
+      "start": "2026-12-14T21:13:55.867449+00:00",
+      "exit": 0,
+      "seconds": 179.866,
+      "peakMiB": 2093,
+      "sha256": "019f60b7f16112dbf499adc6d81f8f25215b1ce4ae2d06649986aecfcd93e2c9",
+      "logsha256": "834373e14bf11a987743a5b950947691836005da503618bfe3e9132f5bc78a05"
+    },
+    {
+      "module": "Upper",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 4,
+      "start": "2026-12-14T21:16:55.734650+00:00",
+      "exit": 0,
+      "seconds": 5.014,
+      "peakMiB": 978,
+      "sha256": "19f44ecabfb36a2cb2da442eee0ae7de4193df84d6a2bb900b5a3271d744c07a",
+      "logsha256": "8b0a3ff6d3430f64d9c89c29bd6e8a5751a7af1870e66d0f3d9313101cafebf1"
+    },
+    {
+      "module": "Long",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 1,
+      "start": "2026-12-14T21:17:00.749445+00:00",
+      "exit": 0,
+      "seconds": 304.256,
+      "peakMiB": 5491,
+      "sha256": "4f65445c633cc6b1b8f0ae9fe2e639d59b6786575c09053c28256c1172251c27",
+      "logsha256": "32d58da08201ba8d94446475d8124f0564557c612bb98034bd6c996c8dcf94f2"
+    },
+    {
+      "module": "Exact",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 4,
+      "start": "2026-12-14T21:22:05.007667+00:00",
+      "exit": 0,
+      "seconds": 18.146,
+      "peakMiB": 3450,
+      "sha256": "a6837ff2e198095ebabbd7450743ff93ac08c2cb86e364e1e5c253f6d180154f",
+      "logsha256": "b323c98365ab5672e5d4cdd0222a9690ecd5f1d001df9e33bae4b1569988393a"
+    },
+    {
+      "module": "Tempo",
+      "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "threads": 4,
+      "start": "2026-12-14T21:23:51.375888+00:00",
+      "exit": 0,
+      "seconds": 16.053,
+      "peakMiB": 3499,
+      "sha256": "8d202cbd764aecb9ffe165ba16237b54f6a713c8c7e78a2efcaf03231eaffbb7",
+      "logsha256": "3bec8b0a4e5d6afa3f5841ff01fe2752c96acc702c42107c83fd1d6766ead065"
+    }
+  ],
+  "scheduling_comparison_only": {
+    "module": "Cover0",
+    "version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "threads": 4,
+    "start": "2026-12-14T21:20:07.463009+00:00",
+    "exit": 0,
+    "seconds": 216.203,
+    "peakMiB": 2091,
+    "sha256": "01e2c50398ec9f3f55d05af135e576f95fa29a0943fc949f3a267e15f6a974e2",
+    "logsha256": "5024c80c95a25974156410abe41d6cb7d57ad9a47ea04db04e7d9e359c06665e",
+    "option": "-DElab.async=false"
+  }
+}
